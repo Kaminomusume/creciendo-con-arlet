@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creciendo con Arlet | Growing in God Kids — Tienda Oficial</title>
+  <meta name="description" content="Cuentos bíblicos, libros de colorear, actividades, stickers y recursos cristianos imprimibles para niños de 3 a 7 años." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFFBF5',
+            warmwhite: '#FFFDF9',
+            skysoft: '#E3F2FD',
+            skyaccent: '#3B9AE1',
+            honey: '#F4B942',
+            honeydeep: '#D99B1F',
+            coral: '#F27D72',
+            coralsoft: '#FDECEA',
+            sage: '#6FA38A',
+            sagesoft: '#E8F3EE',
+            ink: '#2D3142',
+            inksoft: '#5E6478',
+          },
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { background-color: #FFFBF5; color: #2D3142; font-family: 'Inter', sans-serif; }
+    h1, h2, h3, .font-display { font-family: 'Fredoka', sans-serif; }
+    .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -10px rgba(45, 49, 66, 0.12); }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade { animation: fadeIn 0.25s ease-out; }
+  </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+  <!-- ===================== HEADER FIJO ===================== -->
+  <header class="sticky top-0 z-40 bg-warmwhite/95 backdrop-blur border-b border-amber-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Logo / Marca -->
+      <a href="#inicio" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-skyaccent via-sage to-honey flex items-center justify-center text-white font-display font-bold text-lg shadow-sm">
+          GIG
+        </div>
+        <div class="leading-tight">
+          <div class="font-display font-bold text-base sm:text-lg text-ink">Creciendo con Arlet</div>
+          <div class="text-[11px] sm:text-xs font-medium text-inksoft">Growing in God Kids • gigkids.store</div>
+        </div>
+      </a>
+
+      <!-- Navegación Desktop -->
+      <nav class="hidden md:flex items-center gap-1 lg:gap-2">
+        <a href="#catalogo" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-ink hover:bg-skysoft/70 transition">Catálogo</a>
+        <a href="#arma-tu-pack" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-ink hover:bg-amber-100/70 transition flex items-center gap-1.5">
+          Arma tu Pack
+          <span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide rounded-full bg-coral text-white">Hasta 15% OFF</span>
+        </a>
+        <a href="#recursos-gratis" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-ink hover:bg-sagesoft transition">Recursos Gratis</a>
+      </nav>
+
+      <!-- Botón Carrito -->
+      <div class="flex items-center gap-2">
+        <button id="open-cart-btn" type="button" class="relative flex items-center gap-2 px-3.5 py-2.5 rounded-2xl bg-ink text-white text-sm font-semibold hover:bg-slate-700 transition shadow-sm" aria-label="Abrir carrito">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2 9m12-9l2 9M9 21h6"/>
+          </svg>
+          <span class="hidden sm:inline">Carrito</span>
+          <span id="cart-badge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-honey text-ink text-xs font-bold">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navegación Móvil Compacta -->
+    <div class="md:hidden border-t border-amber-100/80 px-3 py-2 flex items-center justify-center gap-2 bg-warmwhite">
+      <a href="#catalogo" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-skysoft/70 text-ink">Catálogo</a>
+      <a href="#arma-tu-pack" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-coralsoft text-coral">Arma tu Pack (-15%)</a>
+      <a href="#recursos-gratis" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-sagesoft text-sage">Gratis</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- ===================== HERO BANNER ===================== -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-skysoft/60 via-cream to-amber-50/70 border-b border-amber-100/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-amber-200 text-xs sm:text-sm font-semibold text-honeydeep shadow-sm mb-5">
+              ✨ Recursos digitales imprimibles • Niños de 3 a 7 años
+            </span>
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.35rem] font-bold text-ink leading-tight mb-5">
+              Historias y actividades que <span class="text-skyaccent">siembran fe</span> y valores en casa
+            </h1>
+            <p class="text-base sm:text-lg text-inksoft max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+              Acompaña el crecimiento espiritual y emocional de tus pequeños junto a <strong>Arlet y Tía Ana</strong>. Descarga cuentos, libros de colorear, actividades y stickers listos para imprimir y disfrutar en familia o escuela bíblica.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
+              <a href="#catalogo" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-skyaccent text-white font-semibold text-sm sm:text-base shadow-md hover:bg-blue-600 transition text-center">
+                Explorar Catálogo
+              </a>
+              <a href="#arma-tu-pack" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-honey text-ink font-semibold text-sm sm:text-base shadow-md hover:bg-amber-400 transition text-center">
+                🎁 Arma tu Pack con Descuento
+              </a>
+            </div>
+            <div class="mt-7 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-inksoft font-medium">
+              <span class="flex items-center gap-1.5"><span class="text-sage">✔</span> Descarga digital PDF</span>
+              <span class="flex items-center gap-1.5"><span class="text-sage">✔</span> Pago seguro con tarjeta</span>
+              <span class="flex items-center gap-1.5"><span class="text-sage">✔</span> Ideal para padres y maestros</span>
+            </div>
+          </div>
+
+          <!-- Tarjeta visual del Hero -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md bg-white rounded-3xl p-6 sm:p-7 shadow-xl border border-amber-100">
+              <div class="absolute -top-3 -right-3 px-3.5 py-1.5 rounded-2xl bg-coral text-white text-xs font-bold shadow-md rotate-3">
+                ¡Hasta 15% OFF en Packs!
+              </div>
+              <div class="grid grid-cols-2 gap-3.5 mb-5">
+                <div class="rounded-2xl p-4 bg-gradient-to-br from-sky-100 to-blue-50 text-center">
+                  <div class="text-3xl mb-1">📖</div>
+                  <div class="font-display font-bold text-sm text-ink">Cuentos</div>
+                  <div class="text-xs text-inksoft">Desde $4.99</div>
+                </div>
+                <div class="rounded-2xl p-4 bg-gradient-to-br from-amber-100 to-yellow-50 text-center">
+                  <div class="text-3xl mb-1">🎨</div>
+                  <div class="font-display font-bold text-sm text-ink">Colorear</div>
+                  <div class="text-xs text-inksoft">Gratis y $3.99</div>
+                </div>
+                <div class="rounded-2xl p-4 bg-gradient-to-br from-emerald-100 to-green-50 text-center">
+                  <div class="text-3xl mb-1">🧩</div>
+                  <div class="font-display font-bold text-sm text-ink">Actividades</div>
+                  <div class="text-xs text-inksoft">30+ págs • $9.99</div>
+                </div>
+                <div class="rounded-2xl p-4 bg-gradient-to-br from-rose-100 to-pink-50 text-center">
+                  <div class="text-3xl mb-1">⭐</div>
+                  <div class="font-display font-bold text-sm text-ink">Stickers</div>
+                  <div class="text-xs text-inksoft">8 págs • $3.99</div>
+                </div>
+              </div>
+              <div class="rounded-2xl bg-cream border border-amber-200/70 p-4 flex items-center justify-between gap-3">
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wide text-sage">Regalo de bienvenida</div>
+                  <div class="font-display font-bold text-sm text-ink">Libro de Colorear Gratis</div>
+                </div>
+                <a href="#recursos-gratis" class="shrink-0 px-3.5 py-2 rounded-xl bg-sage text-white text-xs font-semibold hover:bg-emerald-700 transition">
+                  Descargar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RECURSOS GRATUITOS ===================== -->
+    <section id="recursos-gratis" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-sage bg-sagesoft px-3 py-1 rounded-full mb-2">Descarga directa • $0.00</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-ink">Recursos Gratuitos para tu hogar</h2>
+        </div>
+        <p class="text-sm text-inksoft max-w-md">Empieza hoy sin costo con estos dos PDF listos para imprimir y conocer el estilo de <strong>Creciendo con Arlet</strong>.</p>
+      </div>
+
+      <div id="free-resources-grid" class="grid md:grid-cols-2 gap-6">
+        <!-- Renderizado dinámico desde CONFIG.FREE_RESOURCES -->
+      </div>
+    </section>
+
+    <!-- ===================== CATÁLOGO (TIENDA) ===================== -->
+    <section id="catalogo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 border-t border-amber-100/80">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-skyaccent bg-skysoft px-3 py-1 rounded-full mb-2">Tienda Oficial</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-ink mb-3">Catálogo de Recursos Digitales</h2>
+        <p class="text-sm sm:text-base text-inksoft">
+          Elige los materiales individuales al carrito normal (precio regular). ¿Quieres descuento? Ve a la sección <a href="#arma-tu-pack" class="font-semibold text-coral underline underline-offset-2">Arma tu Pack</a>.
+        </p>
+      </div>
+
+      <!-- Filtros de categoría -->
+      <div id="category-filters" class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-3 mb-8 sm:justify-center">
+        <!-- Renderizado dinámico -->
+      </div>
+
+      <!-- Cuadrícula de productos -->
+      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
+        <!-- Renderizado dinámico -->
+      </div>
+    </section>
+
+    <!-- ===================== ARMA TU PACK (DESCUENTO INSTANTÁNEO) ===================== -->
+    <section id="arma-tu-pack" class="bg-gradient-to-b from-amber-50/80 via-cream to-skysoft/30 border-y border-amber-200/60 py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-8">
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-coral bg-coralsoft px-3.5 py-1 rounded-full mb-3">
+            🎁 Exclusivo en esta sección
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-ink mb-3">Arma tu Pack con Descuento Instantáneo</h2>
+          <p class="text-sm sm:text-base text-inksoft leading-relaxed">
+            Combina tus cuentos, libros y stickers favoritos elegibles y recibe un descuento automático según el monto total de tu pack:
+          </p>
+          <!-- Aviso obligatorio -->
+          <div class="mt-4 inline-flex items-start sm:items-center gap-2.5 text-left bg-white border border-amber-200 rounded-2xl px-4 py-3 text-xs sm:text-sm text-inksoft shadow-sm">
+            <span class="text-honeydeep text-base shrink-0">ℹ️</span>
+            <span><strong>Importante:</strong> El descuento instantáneo aplica únicamente al armar tu pack aquí (no aplica al agregar productos sueltos al carrito ni incluye la <strong>Guía de Oración</strong> ni el <strong>Pack de Cuentos</strong>).</span>
+          </div>
+        </div>
+
+        <!-- Badges de niveles de descuento (se actualizan desde CONFIG.PACK_TIERS) -->
+        <div id="pack-tiers-badges" class="grid grid-cols-3 gap-2.5 sm:gap-4 max-w-2xl mx-auto mb-10">
+          <!-- Renderizado dinámico -->
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-7 items-start">
+          <!-- Lista de productos elegibles para pack -->
+          <div class="lg:col-span-8">
+            <div id="pack-builder-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Renderizado dinámico -->
+            </div>
+          </div>
+
+          <!-- Panel resumen en tiempo real (sticky en desktop) -->
+          <aside class="lg:col-span-4 lg:sticky lg:top-24">
+            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-lg border border-amber-200/80">
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="font-display font-bold text-lg text-ink">Tu Pack Personalizado</h3>
+                <span id="pack-count-badge" class="px-2.5 py-1 rounded-full bg-skysoft text-skyaccent text-xs font-bold">0 elegidos</span>
+              </div>
+
+              <!-- Barra de progreso de descuento -->
+              <div class="mb-4">
+                <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                  <span id="pack-tier-label" class="text-inksoft">Nivel actual: Sin descuento</span>
+                  <span id="pack-percent-label" class="text-coral">0% OFF</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-amber-100 overflow-hidden">
+                  <div id="pack-progress-bar" class="h-full rounded-full bg-gradient-to-r from-honey via-coral to-sage transition-all duration-300" style="width: 0%;"></div>
+                </div>
+                <p id="pack-motivation" class="mt-2 text-xs text-inksoft leading-snug">
+                  Agrega productos elegibles para desbloquear descuentos desde $25.00.
+                </p>
+              </div>
+
+              <!-- Lista de ítems en el pack -->
+              <div id="pack-selected-list" class="max-h-56 overflow-y-auto space-y-2 mb-4 pr-1 border-y border-slate-100 py-3">
+                <p class="text-xs text-center text-inksoft py-4">Aún no has añadido productos a tu pack.</p>
+              </div>
+
+              <!-- Totales del pack -->
+              <div class="space-y-2 text-sm mb-5">
+                <div class="flex justify-between text-inksoft">
+                  <span>Subtotal del Pack</span>
+                  <span id="pack-subtotal" class="font-semibold text-ink">$0.00</span>
+                </div>
+                <div class="flex justify-between text-sage">
+                  <span id="pack-discount-label">Descuento instantáneo (0%)</span>
+                  <span id="pack-discount-amount" class="font-bold">-$0.00</span>
+                </div>
+                <div class="flex justify-between text-base sm:text-lg font-display font-bold text-ink pt-2 border-t border-slate-100">
+                  <span>Total final del Pack</span>
+                  <span id="pack-total">$0.00</span>
+                </div>
+              </div>
+
+              <button id="pack-checkout-btn" type="button" disabled class="w-full py-3.5 px-4 rounded-2xl bg-coral text-white font-semibold text-sm shadow-md hover:bg-rose-500 transition disabled:opacity-45 disabled:cursor-not-allowed">
+                Ir a pagar Pack
+              </button>
+              <button id="pack-clear-btn" type="button" class="w-full mt-2 py-2 text-xs font-semibold text-inksoft hover:text-coral transition hidden">
+                Vaciar selección del pack
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-ink text-white pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-skyaccent via-sage to-honey flex items-center justify-center text-white font-display font-bold">
+              GIG
+            </div>
+            <div>
+              <div class="font-display font-bold text-lg">Creciendo con Arlet</div>
+              <div class="text-xs text-slate-300">Growing in God Kids</div>
+            </div>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed max-w-sm">
+            Recursos cristianos, cuentos y actividades diseñadas con amor para padres y educadores de niños de 3 a 7 años.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-sm uppercase tracking-wider text-honey mb-3">Navegación</h4>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li><a href="#catalogo" class="hover:text-white transition">Catálogo completo</a></li>
+            <li><a href="#arma-tu-pack" class="hover:text-white transition">Arma tu Pack con descuento</a></li>
+            <li><a href="#recursos-gratis" class="hover:text-white transition">Recursos gratuitos (PDF)</a></li>
+            <li id="footer-extra-links" class="pt-1 flex flex-col gap-2"></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-sm uppercase tracking-wider text-honey mb-3">Síguenos y contáctanos</h4>
+          <div id="footer-social-links" class="flex flex-wrap gap-2.5">
+            <!-- Renderizado dinámico desde CONFIG.SOCIAL_LINKS -->
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+        <p>© <span id="current-year"></span> Creciendo con Arlet / Growing in God Kids — <strong>gigkids.store</strong>. Todos los derechos reservados.</p>
+        <p>Pagos seguros procesados con PagueloFacil.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== DRAWER DEL CARRITO NORMAL ===================== -->
+  <div id="cart-overlay" class="fixed inset-0 z-50 hidden">
+    <div id="cart-backdrop" class="absolute inset-0 bg-ink/50 backdrop-blur-[2px]"></div>
+    <aside class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col animate-fade">
+      <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between">
+        <div>
+          <h3 class="font-display font-bold text-lg text-ink">Tu Carrito</h3>
+          <p class="text-xs text-inksoft">Productos sueltos (precio regular sin descuento de pack)</p>
+        </div>
+        <button id="close-cart-btn" type="button" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-ink transition" aria-label="Cerrar carrito">✕</button>
+      </div>
+
+      <div id="cart-items-list" class="flex-1 overflow-y-auto px-5 py-4 space-y-3">
+        <!-- Renderizado dinámico -->
+      </div>
+
+      <div class="p-5 border-t border-slate-100 bg-cream/60">
+        <div class="mb-3 rounded-xl bg-amber-50 border border-amber-200/70 px-3 py-2 text-[11px] text-inksoft">
+          ¿Quieres ahorrar hasta 15%? Usa la sección <a href="#arma-tu-pack" id="cart-go-pack-link" class="font-bold text-coral underline">Arma tu Pack</a>.
+        </div>
+        <div class="flex items-center justify-between mb-4">
+          <span class="text-sm font-medium text-inksoft">Total a pagar</span>
+          <span id="cart-total" class="font-display font-bold text-2xl text-ink">$0.00</span>
+        </div>
+        <div class="grid grid-cols-1 gap-2.5">
+          <button id="cart-pay-btn" type="button" disabled class="w-full py-3.5 rounded-2xl bg-skyaccent text-white font-semibold text-sm shadow hover:bg-blue-600 transition disabled:opacity-45 disabled:cursor-not-allowed">
+            Finalizar Compra (PagueloFacil)
+          </button>
+          <button id="cart-wa-btn" type="button" disabled class="w-full py-3 rounded-2xl bg-sage text-white font-semibold text-sm hover:bg-emerald-700 transition disabled:opacity-45 disabled:cursor-not-allowed">
+            Enviar pedido por WhatsApp
+          </button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===================== MODAL DE RESUMEN DE PACK ===================== -->
+  <div id="pack-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="pack-modal-backdrop" class="absolute inset-0 bg-ink/55 backdrop-blur-[2px]"></div>
+    <div class="relative bg-white w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden animate-fade max-h-[90vh] flex flex-col">
+      <div class="px-6 py-4 bg-gradient-to-r from-honey/30 to-coralsoft flex items-center justify-between border-b border-amber-100">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-coral">Resumen de tu Pack</span>
+          <h3 class="font-display font-bold text-xl text-ink">Código: <span id="modal-pack-code">GIG-PACK</span></h3>
+        </div>
+        <button id="close-pack-modal-btn" type="button" class="w-9 h-9 rounded-xl bg-white/80 hover:bg-white flex items-center justify-center text-ink transition">✕</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4">
+        <div id="modal-pack-items" class="space-y-2 text-sm border-b border-slate-100 pb-4"></div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between text-inksoft">
+            <span>Subtotal</span>
+            <span id="modal-pack-subtotal" class="font-semibold text-ink">$0.00</span>
+          </div>
+          <div class="flex justify-between text-sage">
+            <span id="modal-pack-discount-label">Descuento</span>
+            <span id="modal-pack-discount" class="font-bold">-$0.00</span>
+          </div>
+          <div class="flex justify-between text-lg font-display font-bold text-ink pt-2 border-t border-slate-100">
+            <span>Total final del Pack</span>
+            <span id="modal-pack-total">$0.00</span>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-skysoft/60 border border-sky-200 p-3.5 text-xs text-inksoft leading-relaxed">
+          Al pagar, guarda o envía tu <strong>código de pack</strong> para confirmar los archivos elegidos y recibir la descarga inmediata de tus PDF.
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+          <a id="modal-pack-pf-link" href="#" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-2xl bg-coral text-white font-semibold text-sm text-center shadow hover:bg-rose-500 transition">
+            Pagar con PagueloFacil
+          </a>
+          <a id="modal-pack-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-2xl bg-sage text-white font-semibold text-sm text-center shadow hover:bg-emerald-700 transition">
+            Confirmar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== TOAST DE NOTIFICACIÓN ===================== -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 transition-all duration-300 translate-y-3">
+    <div id="toast-msg" class="px-5 py-3 rounded-2xl bg-ink text-white text-sm font-semibold shadow-xl"></div>
+  </div>
+
+  <!-- ===================== CONFIGURACIÓN Y LÓGICA ===================== -->
+  <script>
+    /**
+     * =========================================================================
+     * CONFIG — EDITA AQUÍ TUS ENLACES, DESCUENTOS Y DATOS EN SEGUNDOS
+     * =========================================================================
+     * 1. Reemplaza los enlaces "#" o de ejemplo en `paymentUrl` por tus enlaces
+     *    reales de PagueloFacil (Enlaces de Pago).
+     * 2. Reemplaza los enlaces en `driveUrl` por los enlaces compartidos de
+     *    Google Drive de tus recursos gratuitos.
+     * 3. En épocas especiales (Navidad, Regreso a Clases), cambia los valores
+     *    de `percent` en `PACK_TIERS` (por ejemplo: 10, 15, 20) y listo.
+     */
+    const CONFIG = {
+      STORE_NAME: 'Creciendo con Arlet',
+      DOMAIN: 'gigkids.store',
+
+      // Número de WhatsApp con código de país (sin signos + ni espacios). Ej: Panamá 507XXXXXXXX
+      WHATSAPP_NUMBER: '50760000000',
+
+      // Enlace de pago genérico de PagueloFacil para packs armados o carrito completo
+      PACK_PAYMENT_URL: 'https://checkout.paguelofacil.com/TU-ENLACE-DE-PACK',
+      CART_PAYMENT_URL: 'https://checkout.paguelofacil.com/TU-ENLACE-DE-CARRITO',
+
+      // Reglas de descuento del Armador de Packs (solo en la sección "Arma tu Pack")
+      PACK_TIERS: [
+        { min: 25, max: 39.99, percent: 5,  label: 'Pack Bronce' },
+        { min: 40, max: 59.99, percent: 10, label: 'Pack Plata' },
+        { min: 60, max: Infinity, percent: 15, label: 'Pack Oro' },
+      ],
+
+      // Recursos gratuitos (descarga directa desde Google Drive)
+      FREE_RESOURCES: [
+        {
+          id: 'free-coloring',
+          title: 'Libro de Colorear Gratis (PDF)',
+          subtitle: 'Héroes y valores bíblicos • Listo para imprimir',
+          description: 'Un regalo de bienvenida para que tus niños coloreen y aprendan en casa mientras descubren el mundo de Arlet.',
+          emoji: '🎨',
+          gradient: 'from-amber-100 via-yellow-50 to-orange-100',
+          driveUrl: 'https://drive.google.com/drive/folders/1HQiwK3hOI7HdyZkUD1P5359fLaIThfQk?usp=drive_link',
+        },
+        {
+          id: 'free-guide',
+          title: 'Guía de Impresión y Bienvenida (PDF)',
+          subtitle: 'Consejos de papel, tamaño y uso en casa',
+          description: 'Aprende cómo imprimir fácilmente tus cuentos, cuadernos y stickers desde casa o en papelería con el mejor resultado.',
+          emoji: '🖨️',
+          gradient: 'from-sky-100 via-blue-50 to-emerald-50',
+          driveUrl: 'https://drive.google.com/drive/folders/1HQiwK3hOI7HdyZkUD1P5359fLaIThfQk?usp=drive_link',
+        },
+      ],
+
+      // Enlaces a redes sociales y otras páginas
+      SOCIAL_LINKS: [
+        { name: 'TikTok',    url: 'https://www.tiktok.com/',               color: 'bg-white/10 hover:bg-white/20' },
+        { name: 'Instagram', url: 'https://www.instagram.com/',            color: 'bg-white/10 hover:bg-white/20' },
+        { name: 'YouTube',   url: 'https://www.youtube.com/@GrowinginGod-kids', color: 'bg-red-500/80 hover:bg-red-500' },
+        { name: 'Facebook',  url: 'https://www.facebook.com/',             color: 'bg-blue-600/80 hover:bg-blue-600' },
+        { name: 'WhatsApp',  url: 'https://wa.me/50760000000',             color: 'bg-emerald-600/80 hover:bg-emerald-600' },
+      ],
+
+      // Otras webs / enlaces extra para el footer
+      EXTRA_LINKS: [
+        { name: 'Linktree GIG Kids', url: 'https://gigkids.netlify.app/' },
+        { name: 'Trinity Art Digital', url: 'https://trinity-art-landing.vercel.app/' },
+      ],
+
+      // Catálogo completo de productos
+      PRODUCTS: [
+        {
+          id: 'cuento-2',
+          title: 'Cuento #2: Aventura con Arlet',
+          category: 'Cuentos',
+          price: 4.99,
+          packEligible: true,
+          emoji: '📖',
+          gradient: 'from-sky-100 to-indigo-100',
+          description: 'Cuento ilustrado en PDF para leer antes de dormir y reforzar valores bíblicos.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-CUENTO-2',
+        },
+        {
+          id: 'cuento-3',
+          title: 'Cuento #3: Aventura con Arlet',
+          category: 'Cuentos',
+          price: 4.99,
+          packEligible: true,
+          emoji: '📘',
+          gradient: 'from-blue-100 to-cyan-100',
+          description: 'Historia cristiana ilustrada para niños de 3 a 7 años con enseñanza práctica.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-CUENTO-3',
+        },
+        {
+          id: 'cuento-4',
+          title: 'Cuento #4: Arlet y los Celos',
+          category: 'Cuentos',
+          price: 4.99,
+          packEligible: true,
+          emoji: '💛',
+          gradient: 'from-amber-100 to-yellow-100',
+          description: 'Ayuda a los pequeños a entender y manejar los celos desde el amor de Dios.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-CUENTO-4',
+        },
+        {
+          id: 'cuento-5',
+          title: 'Cuento #5: Arlet y el Miedo',
+          category: 'Cuentos',
+          price: 4.99,
+          packEligible: true,
+          emoji: '🛡️',
+          gradient: 'from-emerald-100 to-teal-100',
+          description: 'Una tierna historia para superar el miedo confiando en que Dios siempre nos cuida.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-CUENTO-5',
+        },
+        {
+          id: 'cuento-6',
+          title: 'Cuento #6: Aventura con Arlet',
+          category: 'Cuentos',
+          price: 4.99,
+          packEligible: true,
+          emoji: '🌟',
+          gradient: 'from-orange-100 to-amber-100',
+          description: 'Cuento ilustrado en PDF lleno de enseñanzas fáciles de recordar para los niños.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-CUENTO-6',
+        },
+        {
+          id: 'cuento-7',
+          title: 'Cuento #7: Aventura con Arlet',
+          category: 'Cuentos',
+          price: 4.99,
+          packEligible: true,
+          emoji: '🌈',
+          gradient: 'from-rose-100 to-orange-100',
+          description: 'Relato colorido y educativo pensado para compartir en familia o escuela bíblica.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-CUENTO-7',
+        },
+        {
+          id: 'pack-cuentos',
+          title: 'Pack de Cuentos (Colección completa)',
+          category: 'Cuentos',
+          price: 14.99,
+          packEligible: false,
+          badge: 'Precio de paquete',
+          emoji: '📚',
+          gradient: 'from-amber-200 to-orange-100',
+          description: 'Llévate la colección completa de cuentos con ahorro especial ya incluido.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-PACK-CUENTOS',
+        },
+        {
+          id: 'desafio-identidad',
+          title: 'Desafío de Identidad (30 días)',
+          category: 'Desafío y Oración',
+          price: 13.99,
+          packEligible: true,
+          badge: 'Semanas 1 a 4',
+          emoji: '👑',
+          gradient: 'from-purple-100 to-pink-100',
+          description: 'Cuatro semanas de actividades y verdades bíblicas para afirmar quiénes son en Cristo.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-DESAFIO-IDENTIDAD',
+        },
+        {
+          id: 'guia-oracion',
+          title: 'Guía de Oración',
+          category: 'Desafío y Oración',
+          price: 19.99,
+          packEligible: false,
+          noDiscountBadge: true,
+          emoji: '🙏',
+          gradient: 'from-slate-100 to-sky-100',
+          description: 'Recurso especial para guiar a tus hijos y familia en una rutina diaria de oración.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-GUIA-ORACION',
+        },
+        {
+          id: 'libro-colorear-heroes',
+          title: 'Libro de Colorear: Héroes de la Biblia',
+          category: 'Libros de Colorear',
+          price: 3.99,
+          packEligible: true,
+          emoji: '🖍️',
+          gradient: 'from-yellow-100 to-lime-100',
+          description: 'Láminas creativas listas para imprimir y colorear con héroes bíblicos.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-COLOREAR-HEROES',
+        },
+        {
+          id: 'libro-actividades',
+          title: 'Libro de Actividades (30+ páginas)',
+          category: 'Actividades',
+          price: 9.99,
+          packEligible: true,
+          emoji: '🧩',
+          gradient: 'from-green-100 to-emerald-100',
+          description: 'Más de 30 páginas de juegos, laberintos, recortes y dinámicas bíblicas.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-ACTIVIDADES',
+        },
+        {
+          id: 'pack-stickers',
+          title: 'Pack Completo de Stickers Imprimibles',
+          category: 'Stickers',
+          price: 3.99,
+          packEligible: true,
+          badge: '8 páginas',
+          emoji: '⭐',
+          gradient: 'from-pink-100 to-rose-100',
+          description: '8 páginas llenas de stickers adorables de Arlet listos para imprimir y recortar.',
+          paymentUrl: 'https://checkout.paguelofacil.com/TU-ENLACE-STICKERS',
+        },
+      ],
+    };
+
+    // ===================== ESTADO DE LA APLICACIÓN =====================
+    const CATEGORIES = ['Todos', 'Cuentos', 'Libros de Colorear', 'Actividades', 'Desafío y Oración', 'Stickers'];
+    let activeCategory = 'Todos';
+    let cart = JSON.parse(localStorage.getItem('gigkids_cart') || '[]'); // [{ id, qty }]
+    let packSelection = new Set(JSON.parse(localStorage.getItem('gigkids_pack') || '[]')); // Set of product IDs
+
+    const fmt = (n) => `$${Number(n).toFixed(2)}`;
+    const findProduct = (id) => CONFIG.PRODUCTS.find((p) => p.id === id);
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msg = document.getElementById('toast-msg');
+      msg.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-3');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+…      renderPackTiersBadges();
+      renderPackBuilder();
+      updatePackSummary();
+      updateCartUI();
+      renderFooter();
+      initEvents();
+    });
+  </script>
+</body>
+</html>
