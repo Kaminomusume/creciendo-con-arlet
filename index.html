@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Creciendo con Arlet | Growing in God Kids — Tienda Oficial</title>
-  <link rel="icon" type="image/jpg" href="img/logogigks1.jpg" />
+  <link rel="icon" type="image/png" href="img/logogigks1.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,21 +13,9 @@
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: {
-            display: ['Fredoka', 'sans-serif'],
-            body: ['Nunito', 'sans-serif'],
-          },
+          fontFamily: { display: ['Fredoka', 'sans-serif'], body: ['Nunito', 'sans-serif'] },
           colors: {
-            brand: {
-              coral: '#FF7E67',
-              peach: '#FFE3D8',
-              mint: '#7ED6B8',
-              sky: '#7CC6FE',
-              butter: '#FFD966',
-              lavender: '#B89CF6',
-              cream: '#FFFBF5',
-              ink: '#2D2A32',
-            }
+            brand: { coral: '#FF7E67', peach: '#FFE3D8', mint: '#7ED6B8', sky: '#7CC6FE', butter: '#FFD966', cream: '#FFFBF5', ink: '#2D2A32' }
           }
         }
       }
@@ -37,36 +25,31 @@
     body { font-family: 'Nunito', sans-serif; background-color: #FFFBF5; color: #2D2A32; }
     h1, h2, h3, .font-display { font-family: 'Fredoka', sans-serif; }
     .card-shadow { box-shadow: 0 10px 28px rgba(45, 42, 50, 0.08); }
-    .card-shadow:hover { box-shadow: 0 14px 34px rgba(45, 42, 50, 0.13); }
     .tab-active { background: #FF7E67; color: #fff; box-shadow: 0 6px 16px rgba(255,126,103,0.35); }
     .badge-pack { background: linear-gradient(135deg, #7ED6B8, #7CC6FE); }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- TOP BAR -->
   <div class="bg-brand-ink text-white text-xs sm:text-sm py-2 px-4 text-center font-semibold">
     Descarga digital inmediata • Recursos bíblicos en español e inglés para niños de 2 a 9 años ✨
   </div>
 
-  <!-- NAVBAR -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-orange-100">
     <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
       <a href="#" class="flex items-center gap-3">
-        <img src="img/logogigks1.jpg" alt="Growing in God Kids" class="h-12 w-12 object-cover rounded-full shadow-sm" />
+        <img src="img/logogigks1.png" alt="Growing in God Kids" class="h-12 w-12 object-cover rounded-full shadow-sm" />
         <div class="hidden sm:block leading-tight">
           <div class="font-display font-bold text-lg text-brand-ink">Creciendo con Arlet</div>
           <div class="text-xs text-slate-500 font-semibold">Growing in God Kids • gigkids.store</div>
         </div>
       </a>
-
       <nav class="hidden md:flex items-center gap-6 font-bold text-sm text-slate-700">
         <a href="#tienda" onclick="switchView('catalog')" class="hover:text-brand-coral transition">Catálogo</a>
         <a href="#tienda" onclick="switchView('pack')" class="hover:text-brand-coral transition">Arma tu Pack</a>
         <a href="#gratis" class="hover:text-brand-coral transition">Gratis</a>
         <a href="#contacto" class="hover:text-brand-coral transition">Contacto</a>
       </nav>
-
       <button onclick="toggleCart(true)" class="relative flex items-center gap-2 bg-brand-coral hover:bg-[#f26c55] text-white font-display font-semibold px-4 py-2 rounded-full transition shadow-sm">
         <span>🛒 Carrito</span>
         <span id="cart-count" class="bg-white text-brand-coral text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
@@ -74,13 +57,10 @@
     </div>
   </header>
 
-  <!-- HERO CON BANNER -->
   <section class="relative overflow-hidden bg-gradient-to-br from-[#FFF1E6] via-[#FFFBF5] to-[#E8F6FF]">
     <div class="max-w-6xl mx-auto px-4 py-10 md:py-14 grid md:grid-cols-2 gap-8 items-center">
       <div>
-        <span class="inline-block bg-brand-butter/60 text-brand-ink font-bold text-xs px-3 py-1 rounded-full mb-4">
-          🌱 Recursos Bíblicos Digitales
-        </span>
+        <span class="inline-block bg-brand-butter/60 text-brand-ink font-bold text-xs px-3 py-1 rounded-full mb-4">🌱 Recursos Bíblicos Digitales</span>
         <h1 class="font-display text-4xl sm:text-5xl font-bold leading-tight text-brand-ink mb-4">
           Aprende de Dios jugando con <span class="text-brand-coral">Arlet y Tía Ana</span>
         </h1>
@@ -88,38 +68,24 @@
           Cuentos ilustrados, libros de colorear, actividades didácticas, desafío de identidad y stickers listos para descargar e imprimir en casa.
         </p>
         <div class="flex flex-wrap gap-3">
-          <a href="#tienda" onclick="switchView('catalog')" class="bg-brand-coral hover:bg-[#f26c55] text-white font-display font-semibold px-6 py-3 rounded-full shadow-md transition">
-            Ver Catálogo
-          </a>
-          <a href="#tienda" onclick="switchView('pack')" class="bg-white border-2 border-brand-mint text-brand-ink hover:bg-brand-mint/20 font-display font-semibold px-6 py-3 rounded-full transition">
-            🎁 Arma tu Pack (hasta 15% off)
-          </a>
+          <a href="#tienda" onclick="switchView('catalog')" class="bg-brand-coral hover:bg-[#f26c55] text-white font-display font-semibold px-6 py-3 rounded-full shadow-md transition">Ver Catálogo</a>
+          <a href="#tienda" onclick="switchView('pack')" class="bg-white border-2 border-brand-mint text-brand-ink hover:bg-brand-mint/20 font-display font-semibold px-6 py-3 rounded-full transition">🎁 Arma tu Pack (hasta 15% off)</a>
         </div>
       </div>
-
       <div class="relative">
         <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-white">
-          <img src="img/image_55c7ea.png" alt="Arlet y Tía Ana - Growing in God Kids" class="w-full h-auto object-cover" />
+          <img src="img/Banner para el header.png" alt="Arlet y Tía Ana - Growing in God Kids" class="w-full h-auto object-cover" />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTENEDOR PRINCIPAL: CATÁLOGO / ARMADOR DE PACKS -->
   <main id="tienda" class="max-w-6xl mx-auto px-4 py-12 flex-1 w-full">
-
-    <!-- TABS DE VISTA -->
     <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
       <div class="inline-flex bg-white p-1.5 rounded-full card-shadow border border-orange-100">
-        <button id="tab-catalog" onclick="switchView('catalog')" class="tab-active px-5 py-2.5 rounded-full font-display font-semibold text-sm sm:text-base transition">
-          📚 Catálogo Normal
-        </button>
-        <button id="tab-pack" onclick="switchView('pack')" class="px-5 py-2.5 rounded-full font-display font-semibold text-sm sm:text-base text-slate-600 hover:text-brand-ink transition">
-          🎁 Arma tu Pack (5% – 15% off)
-        </button>
+        <button id="tab-catalog" onclick="switchView('catalog')" class="tab-active px-5 py-2.5 rounded-full font-display font-semibold text-sm sm:text-base transition">📚 Catálogo Normal</button>
+        <button id="tab-pack" onclick="switchView('pack')" class="px-5 py-2.5 rounded-full font-display font-semibold text-sm sm:text-base text-slate-600 hover:text-brand-ink transition">🎁 Arma tu Pack (5% – 15% off)</button>
       </div>
-
-      <!-- FILTROS DE CATEGORÍA (solo catálogo normal) -->
       <div id="category-filters" class="flex flex-wrap gap-2">
         <button onclick="filterCategory('Todos')" class="cat-btn bg-brand-ink text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition">Todos</button>
         <button onclick="filterCategory('Cuentos')" class="cat-btn bg-white border border-slate-200 text-slate-700 hover:border-brand-coral px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition">Cuentos</button>
@@ -130,103 +96,62 @@
       </div>
     </div>
 
-    <!-- VISTA 1: CATÁLOGO NORMAL -->
     <section id="view-catalog">
-      <div class="mb-6 bg-orange-50 border border-orange-100 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <p class="text-sm font-semibold text-slate-700">
-          Cada producto cuenta con <strong>Compra Directa</strong> segura con tarjeta y descarga digital. ¿Quieres descuento? Usa la pestaña <strong>Arma tu Pack</strong>.
-        </p>
-        <button onclick="switchView('pack')" class="text-brand-coral font-display font-bold text-sm underline whitespace-nowrap">
-          Ir al Armador de Packs →
-        </button>
+      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <p class="text-slate-500 font-semibold col-span-full text-center py-8">Cargando catálogo...</p>
       </div>
-
-      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
 
-    <!-- VISTA 2: ARMADOR DE PACKS -->
     <section id="view-pack" class="hidden">
       <div class="bg-white rounded-3xl p-6 card-shadow border border-emerald-100 mb-8">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div class="flex-1">
-            <span class="badge-pack text-brand-ink font-extrabold text-xs px-3 py-1 rounded-full">
-              SOLO PRODUCTOS ELEGIBLES
-            </span>
+            <span class="badge-pack text-brand-ink font-extrabold text-xs px-3 py-1 rounded-full">SOLO PRODUCTOS ELEGIBLES</span>
             <h2 class="font-display text-2xl sm:text-3xl font-bold mt-2 mb-1">Arma tu Pack personalizado</h2>
-            <p class="text-slate-600 text-sm font-semibold">
-              El descuento se calcula automáticamente según el monto de tu pack. <em>(La Guía de Oración y el Pack de Cuentos no participan en descuentos de pack).</em>
-            </p>
+            <p class="text-slate-600 text-sm font-semibold">El descuento se calcula automáticamente según el monto de tu pack. <em>(La Guía de Oración y el Pack de Cuentos no participan en descuentos).</em></p>
             <div class="mt-4 flex flex-wrap gap-2 text-xs font-extrabold">
               <span class="bg-slate-100 px-3 py-1 rounded-full text-slate-700">$25 – $39.99 → 5% off</span>
               <span class="bg-slate-100 px-3 py-1 rounded-full text-slate-700">$40 – $59.99 → 10% off</span>
               <span class="bg-slate-100 px-3 py-1 rounded-full text-slate-700">$60 o más → 15% off</span>
             </div>
           </div>
-
           <div class="w-full md:w-80 bg-brand-cream border border-orange-100 rounded-2xl p-4">
-            <div class="flex justify-between text-sm font-bold mb-1">
-              <span>Subtotal Pack:</span>
-              <span id="pack-subtotal">$0.00</span>
-            </div>
-            <div class="flex justify-between text-sm font-bold text-emerald-600 mb-1">
-              <span>Descuento (<span id="pack-discount-pct">0%</span>):</span>
-              <span id="pack-discount-amt">-$0.00</span>
-            </div>
-            <div class="border-t border-orange-200 my-2 pt-2 flex justify-between font-display text-xl font-bold">
-              <span>Total Pack:</span>
-              <span id="pack-total">$0.00</span>
-            </div>
-            <div class="w-full bg-slate-200 h-2.5 rounded-full overflow-hidden mt-2">
-              <div id="pack-progress" class="bg-emerald-400 h-full transition-all duration-300" style="width: 0%"></div>
-            </div>
-            <p id="pack-hint" class="text-xs text-slate-600 font-semibold mt-2 text-center">
-              Agrega $25.00 para activar 5% de descuento.
-            </p>
-            <button id="pack-checkout-btn" onclick="checkoutPack()" disabled class="w-full mt-3 bg-brand-coral disabled:bg-slate-300 text-white font-display font-semibold py-2.5 rounded-full transition">
-              Pagar mi Pack en línea
-            </button>
-            <p class="text-[11px] text-slate-500 text-center mt-2">
-              Pago seguro en línea con PagueloFacil.
-            </p>
+            <div class="flex justify-between text-sm font-bold mb-1"><span>Subtotal Pack:</span><span id="pack-subtotal">$0.00</span></div>
+            <div class="flex justify-between text-sm font-bold text-emerald-600 mb-1"><span>Descuento (<span id="pack-discount-pct">0%</span>):</span><span id="pack-discount-amt">-$0.00</span></div>
+            <div class="border-t border-orange-200 my-2 pt-2 flex justify-between font-display text-xl font-bold"><span>Total Pack:</span><span id="pack-total">$0.00</span></div>
+            <div class="w-full bg-slate-200 h-2.5 rounded-full overflow-hidden mt-2"><div id="pack-progress" class="bg-emerald-400 h-full transition-all duration-300" style="width: 0%"></div></div>
+            <p id="pack-hint" class="text-xs text-slate-600 font-semibold mt-2 text-center">Agrega $25.00 para activar 5% de descuento.</p>
+            <button id="pack-checkout-btn" onclick="payOrder('pack')" disabled class="w-full mt-3 bg-brand-coral disabled:bg-slate-300 text-white font-display font-semibold py-2.5 rounded-full transition">Pagar mi Pack en línea</button>
           </div>
         </div>
       </div>
-
       <div id="pack-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
 
-    <!-- SECCIÓN RECURSOS GRATUITOS -->
     <section id="gratis" class="mt-16">
       <div class="text-center mb-8">
-        <span class="bg-brand-mint/40 text-brand-ink font-extrabold text-xs px-3 py-1 rounded-full">
-          🎁 REGALOS PARA TU FAMILIA
-        </span>
+        <span class="bg-brand-mint/40 text-brand-ink font-extrabold text-xs px-3 py-1 rounded-full">🎁 REGALOS PARA TU FAMILIA</span>
         <h2 class="font-display text-3xl font-bold mt-2">Descargas Gratuitas</h2>
-        <p class="text-slate-600 font-semibold mt-1">Descarga estos materiales sin costo para probar nuestros recursos.</p>
       </div>
       <div id="free-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
     </section>
-
   </main>
 
-  <!-- FOOTER / CONTACTO -->
   <footer id="contacto" class="bg-brand-ink text-white mt-16 py-10 px-4">
     <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
       <div class="flex items-center gap-3">
-        <img src="img/logogigks1.jpg" alt="GiG Kids Logo" class="h-14 w-14 rounded-full object-cover border-2 border-white/20" />
+        <img src="img/logogigks1.png" alt="GiG Kids Logo" class="h-14 w-14 rounded-full object-cover border-2 border-white/20" />
         <div>
           <div class="font-display font-bold text-lg">Creciendo con Arlet</div>
           <div class="text-xs text-slate-300">Growing in God Kids • gigkids.store</div>
         </div>
       </div>
-
       <div class="flex flex-wrap gap-3 justify-start md:justify-center text-sm font-bold">
-        <a id="link-tiktok" href="#" target="_blank" class="bg-white/10 hover:bg-brand-coral px-4 py-2 rounded-full transition">TikTok</a>
-        <a id="link-instagram" href="#" target="_blank" class="bg-white/10 hover:bg-brand-coral px-4 py-2 rounded-full transition">Instagram</a>
-        <a id="link-facebook" href="#" target="_blank" class="bg-white/10 hover:bg-brand-coral px-4 py-2 rounded-full transition">Facebook</a>
-        <a id="link-youtube" href="#" target="_blank" class="bg-white/10 hover:bg-brand-coral px-4 py-2 rounded-full transition">YouTube</a>
+        <a href="https://www.tiktok.com/@growingingodkids" target="_blank" class="bg-white/10 hover:bg-brand-coral px-4 py-2 rounded-full transition">TikTok</a>
+        <a href="https://www.instagram.com/growingingodkids" target="_blank" class="bg-white/10 hover:bg-brand-coral px-4 py-2 rounded-full transition">Instagram</a>
+        <a href="https://www.facebook.com/growingingodkids" target="_blank" class="bg-white/10 hover:bg-brand-coral px-4 py-2 rounded-full transition">Facebook</a>
+        <a href="https://www.youtube.com/@GrowinginGod-kids" target="_blank" class="bg-white/10 hover:bg-brand-coral px-4 py-2 rounded-full transition">YouTube</a>
       </div>
-
       <div class="md:text-right">
         <p class="text-xs text-slate-300 font-semibold">Tienda digital internacional • gigkids.store</p>
         <p class="text-xs text-slate-400 mt-1">© 2026 Creciendo con Arlet / Growing in God Kids</p>
@@ -234,7 +159,6 @@
     </div>
   </footer>
 
-  <!-- DRAWER CARRITO NORMAL -->
   <div id="cart-modal" class="fixed inset-0 z-50 hidden">
     <div class="absolute inset-0 bg-black/40" onclick="toggleCart(false)"></div>
     <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col">
@@ -244,282 +168,50 @@
       </div>
       <div id="cart-items" class="p-5 flex-1 overflow-y-auto space-y-3"></div>
       <div class="p-5 border-t bg-brand-cream">
-        <div class="flex justify-between font-display text-xl font-bold mb-3">
-          <span>Total:</span>
-          <span id="cart-total">$0.00</span>
-        </div>
-        <button onclick="checkoutCart()" class="w-full bg-brand-coral hover:bg-[#f26c55] text-white font-display font-semibold py-3 rounded-full transition">
-          Pagar con PagueloFacil
-        </button>
-        <p id="cart-notice" class="text-[11px] text-slate-500 text-center mt-2">
-          Al pagar, PagueloFacil te redirige a tu descarga digital.
-        </p>
+        <div class="flex justify-between font-display text-xl font-bold mb-3"><span>Total:</span><span id="cart-total">$0.00</span></div>
+        <button onclick="payOrder('cart')" class="w-full bg-brand-coral hover:bg-[#f26c55] text-white font-display font-semibold py-3 rounded-full transition">Pagar con PagueloFacil</button>
       </div>
     </div>
   </div>
 
-  <!-- MODAL VISTA RÁPIDA IMAGEN -->
   <div id="preview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70" onclick="closePreview()">
     <img id="preview-img" src="" alt="Vista previa" class="max-h-[88vh] max-w-[92vw] rounded-2xl shadow-2xl bg-white" />
   </div>
 
   <script>
-    // =========================================================================
-    // CONFIGURACIÓN PRINCIPAL
-    // =========================================================================
-    const CONFIG = {
-      SOCIAL_LINKS: {
-        tiktok: "https://www.tiktok.com/@growingingodkids",
-        instagram: "https://www.instagram.com/growingingodkids",
-        facebook: "https://www.facebook.com/growingingodkids",
-        youtube: "https://www.youtube.com/@GrowinginGod-kids"
-      },
-      // Descuentos del Armador de Packs (puedes subirlos en temporadas especiales)
-      PACK_TIERS: [
-        { min: 60, percent: 15 },
-        { min: 40, percent: 10 },
-        { min: 25, percent: 5 }
-      ]
-    };
+    let PRODUCTS = [], FREE_RESOURCES = [], PACK_TIERS = [];
+    let activeCategory = "Todos", cart = [], packSelection = new Set();
 
-    // RECURSOS GRATUITOS (con tus enlaces reales de Google Drive)
-    const FREE_RESOURCES = [
-      {
-        id: "free-coloring",
-        title: "Libro de Colorear Gratis (PDF)",
-        desc: "Páginas bíblicas listas para imprimir y disfrutar en familia hoy mismo.",
-        image: "img/arlet for page styke or desing1.jpeg",
-        driveUrl: "https://drive.google.com/drive/folders/1abf_fwcUlxr0Fqf2fAdGZp4tY3ZhM5Oi?usp=sharing"
-      },
-      {
-        id: "free-guide",
-        title: "Guía de Impresión y Bienvenida (PDF)",
-        desc: "Consejos de papel, tamaño real (100%) y laminado para que tus recursos queden perfectos.",
-        image: "img/TIA ANA Y ARLET.jpeg",
-        driveUrl: "https://drive.google.com/file/d/1t2IWlryk0QJlFTBlrU_ZQxEId5OZyfKp/view?usp=sharing"
+    async function loadStore() {
+      try {
+        const res = await fetch("/api/catalog");
+        const data = await res.json();
+        PRODUCTS = data.products || [];
+        FREE_RESOURCES = data.freeResources || [];
+        PACK_TIERS = data.packTiers || [];
+        renderCatalog();
+        renderFree();
+        updateCartUI();
+      } catch (e) {
+        document.getElementById("catalog-grid").innerHTML = `<p class="text-red-500 font-semibold col-span-full text-center py-8">No se pudo cargar el catálogo.</p>`;
       }
-    ];
-
-    // CATÁLOGO COMPLETO CON TUS 16 ENLACES REALES DE PAGUELOFACIL
-    const PRODUCTS = [
-      // CUENTOS ($4.99 c/u — elegibles para pack)
-      {
-        id: "cuento-1",
-        title: "Cuento 1: Arlet y el Perdón",
-        category: "Cuentos",
-        price: 4.99,
-        packEligible: true,
-        image: "img/CUENTO 1.jpg",
-        desc: "Efesios 4:32 • Cuando alguien me hace daño, ¿cómo puedo perdonar?",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-c77e6405-2ea5-489e-b9b1-7c9cca853e2b"
-      },
-      {
-        id: "cuento-2",
-        title: "Cuento 2: Arlet y la Amistad",
-        category: "Cuentos",
-        price: 4.99,
-        packEligible: true,
-        image: "img/_CUENTO 2.jpg",
-        desc: "Cuando siento que mi amigo ya no me necesita.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-0c1c4ffb-1be7-4ab9-b155-30194310bc74"
-      },
-      {
-        id: "cuento-3",
-        title: "Cuento 3: Arlet y la Verdad",
-        category: "Cuentos",
-        price: 4.99,
-        packEligible: true,
-        image: "img/_CUENTO 3.jpg",
-        desc: "Efesios 4:25 • Cuando decir la verdad da miedo.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-c0c5b364-38c6-46e7-882c-fd326f2ca326"
-      },
-      {
-        id: "cuento-4",
-        title: "Cuento 4: Arlet y los Celos",
-        category: "Cuentos",
-        price: 4.99,
-        packEligible: true,
-        image: "img/_CUENTO 4.jpg",
-        desc: "Salmo 139:14 • Cuando la alegría de otro me hace pensar que yo valgo menos.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-25bcaa95-e650-4ac7-bd89-403a8867420a"
-      },
-      {
-        id: "cuento-5",
-        title: "Cuento 5: Arlet y el Miedo",
-        category: "Cuentos",
-        price: 4.99,
-        packEligible: true,
-        image: "img/_CUENTO 5.jpg",
-        desc: "Salmo 56:3 • Cuando tengo miedo, ¿qué puedo hacer?",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-e670d4b8-1ae7-4faa-a527-79b3a6203844"
-      },
-      {
-        id: "cuento-6",
-        title: "Cuento 6: El Corazón que no Quería Compartir",
-        category: "Cuentos",
-        price: 4.99,
-        packEligible: true,
-        image: "img/CUENTO 6.jpg",
-        desc: "Proverbios 22:9 • Cuando decir 'es mío' parece la única opción.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-c87ab85e-caf3-48ed-9ed7-0d9ae986af34"
-      },
-      {
-        id: "cuento-7",
-        title: "Cuento 7: Arlet y las Palabras que Duelen",
-        category: "Cuentos",
-        price: 4.99,
-        packEligible: true,
-        image: "img/CUENTO 7.jpg",
-        desc: "Efesios 4:29 • Lo que digo puede construir o lastimar.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-ceadcbca-83ba-4b27-961a-f5200c0b039c"
-      },
-
-      // PACKS Y GUÍAS
-      {
-        id: "pack-cuentos",
-        title: "Pack de Cuentos con Arlet",
-        category: "Packs y Guías",
-        price: 14.99,
-        packEligible: false,
-        image: "img/DIGITAL DOWNLOAD-PACK 1.jpg",
-        desc: "Colección especial de cuentos ilustrados. (Ya tiene precio de paquete).",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-e5197970-ab80-4201-9185-3b281b06c989"
-      },
-      {
-        id: "desafio-identidad",
-        title: "Desafío de Identidad (4 Semanas)",
-        category: "Packs y Guías",
-        price: 13.99,
-        packEligible: true,
-        image: "img/DESAFÍO DE IDENTIDAD.jpg",
-        desc: "Recursos y dinámicas para afirmar la identidad en Dios semana a semana.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-d63a539c-7c6c-448d-8c35-0cca074e3412"
-      },
-      {
-        id: "guia-oracion",
-        title: "Mi Diario de Oración con Arlet (30 Días)",
-        category: "Packs y Guías",
-        price: 19.99,
-        packEligible: false,
-        image: "img/DIario de oracion con Arlet.jpg",
-        desc: "30 días para hablar con Dios, agradecer y crecer en fe. (Sin descuento).",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-dd4b3e6c-75b2-44d0-9d26-9b815fac5fe4"
-      },
-
-      // LIBROS DE COLOREAR ($3.99 c/u — elegibles para pack)
-      {
-        id: "colorear-heroes",
-        title: "Libro de Colorear: Héroes de la Fe",
-        category: "Colorear",
-        price: 3.99,
-        packEligible: true,
-        image: "img/Coloring book-Heroes de la fe.jpg",
-        desc: "Edad 2 a 9 años • Aventuras bíblicas ilustradas listas para colorear.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-9d6f85b9-90e6-4026-b0d4-3ad1c50b78bb"
-      },
-      {
-        id: "colorear-noe",
-        title: "Libro de Colorear: El Arca de Noé",
-        category: "Colorear",
-        price: 3.99,
-        packEligible: true,
-        image: "img/Libro de Colorear El Arca de Noé Edad 2 a 5 años.jpg",
-        desc: "Edad 2 a 5 años • Dibujos grandes y tiernos del Arca de Noé.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-8d9df3c4-0e72-41b2-84fd-382b806c25e5"
-      },
-      {
-        id: "colorear-biblia",
-        title: "Bible Adventures: Coloring Book",
-        category: "Colorear",
-        price: 3.99,
-        packEligible: true,
-        image: "img/Libro de Colorear: Héroes de la Biblia con Arlet.jpg",
-        desc: "Edición bilingüe • La Creación, Noé, Jonás y Moisés.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-4d3716ce-7263-4be7-ac22-80b1682dd516"
-      },
-
-      // ACTIVIDADES ($9.99 c/u — elegibles para pack)
-      {
-        id: "actividades-didacticas",
-        title: "Actividades Didácticas Cristianas",
-        category: "Actividades",
-        price: 9.99,
-        packEligible: true,
-        image: "img/_Actividades Didácticas Cristianas.jpg",
-        desc: "Edad 2 a 5 años • Juegos, manualidades y ejercicios bíblicos.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-e59818ec-8d27-4bbf-be89-0c53fa8e9c0f"
-      },
-      {
-        id: "trazos-dios",
-        title: "Mis Primeros Trazos con Dios",
-        category: "Actividades",
-        price: 9.99,
-        packEligible: true,
-        image: "img/Trazos y Garabatos.jpg",
-        desc: "Edad 2 a 5 años • Motricidad fina, trazos y garabatos con fe.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-87cb96e6-8648-4233-ba98-4f230a82de1d"
-      },
-
-      // STICKERS ($3.99 pack completo de 8 páginas — elegible para pack)
-      {
-        id: "stickers-pack",
-        title: "Pack de Stickers Imprimibles (8 páginas)",
-        category: "Stickers",
-        price: 3.99,
-        packEligible: true,
-        image: "img/growing-god-kids-christian-faith-sticker-sheet.jpg",
-        desc: "Pack completo de 8 páginas listas para imprimir, recortar y pegar.",
-        paymentUrl: "https://checkout.paguelofacil.com?code=LK-cf4b83c8-1413-4b7a-9deb-62529855bd93"
-      }
-    ];
-
-    // =========================================================================
-    // ESTADO Y RENDERIZADO
-    // =========================================================================
-    let activeCategory = "Todos";
-    let cart = [];
-    let packSelection = new Set();
-
-    function initLinks() {
-      document.getElementById("link-tiktok").href = CONFIG.SOCIAL_LINKS.tiktok;
-      document.getElementById("link-instagram").href = CONFIG.SOCIAL_LINKS.instagram;
-      document.getElementById("link-facebook").href = CONFIG.SOCIAL_LINKS.facebook;
-      document.getElementById("link-youtube").href = CONFIG.SOCIAL_LINKS.youtube;
     }
 
     function switchView(view) {
-      const catSec = document.getElementById("view-catalog");
-      const packSec = document.getElementById("view-pack");
-      const filters = document.getElementById("category-filters");
-      const tabCat = document.getElementById("tab-catalog");
-      const tabPack = document.getElementById("tab-pack");
-
-      if (view === "pack") {
-        catSec.classList.add("hidden");
-        filters.classList.add("hidden");
-        packSec.classList.remove("hidden");
-        tabPack.classList.add("tab-active");
-        tabPack.classList.remove("text-slate-600");
-        tabCat.classList.remove("tab-active");
-        tabCat.classList.add("text-slate-600");
-        renderPackGrid();
-      } else {
-        packSec.classList.add("hidden");
-        filters.classList.remove("hidden");
-        catSec.classList.remove("hidden");
-        tabCat.classList.add("tab-active");
-        tabCat.classList.remove("text-slate-600");
-        tabPack.classList.remove("tab-active");
-        tabPack.classList.add("text-slate-600");
-        renderCatalog();
-      }
+      const isPack = view === "pack";
+      document.getElementById("view-catalog").classList.toggle("hidden", isPack);
+      document.getElementById("category-filters").classList.toggle("hidden", isPack);
+      document.getElementById("view-pack").classList.toggle("hidden", !isPack);
+      document.getElementById("tab-pack").classList.toggle("tab-active", isPack);
+      document.getElementById("tab-catalog").classList.toggle("tab-active", !isPack);
+      if (isPack) renderPackGrid(); else renderCatalog();
     }
 
     function filterCategory(cat) {
       activeCategory = cat;
       document.querySelectorAll(".cat-btn").forEach(btn => {
-        const isActive = btn.textContent.trim() === cat;
-        btn.className = isActive
+        const active = btn.textContent.trim() === cat;
+        btn.className = active
           ? "cat-btn bg-brand-ink text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition"
           : "cat-btn bg-white border border-slate-200 text-slate-700 hover:border-brand-coral px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition";
       });
@@ -527,42 +219,29 @@
     }
 
     function renderCatalog() {
-      const grid = document.getElementById("catalog-grid");
-      const list = activeCategory === "Todos"
-        ? PRODUCTS
-        : PRODUCTS.filter(p => p.category === activeCategory);
-
-      grid.innerHTML = list.map(p => `
+      const list = activeCategory === "Todos" ? PRODUCTS : PRODUCTS.filter(p => p.category === activeCategory);
+      document.getElementById("catalog-grid").innerHTML = list.map(p => `
         <article class="bg-white rounded-3xl overflow-hidden card-shadow border border-orange-50 flex flex-col">
           <div class="relative aspect-[4/5] bg-slate-100 cursor-pointer overflow-hidden" onclick="openPreview('${p.image.replace(/'/g, "\\'")}')">
             <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
-            <span class="absolute top-3 left-3 bg-white/90 text-brand-ink text-xs font-extrabold px-2.5 py-1 rounded-full shadow-sm">
-              ${p.category}
-            </span>
-            ${p.packEligible ? `<span class="absolute top-3 right-3 badge-pack text-brand-ink text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow-sm">Apto para Pack</span>` : ``}
+            <span class="absolute top-3 left-3 bg-white/90 text-brand-ink text-xs font-extrabold px-2.5 py-1 rounded-full">${p.category}</span>
+            ${p.packEligible ? `<span class="absolute top-3 right-3 badge-pack text-brand-ink text-[11px] font-extrabold px-2.5 py-1 rounded-full">Apto para Pack</span>` : ``}
           </div>
           <div class="p-5 flex-1 flex flex-col">
             <h3 class="font-display font-bold text-lg leading-snug mb-1">${p.title}</h3>
             <p class="text-xs text-slate-600 font-semibold mb-4 flex-1">${p.desc}</p>
             <div class="flex items-center justify-between gap-2 mb-3">
               <span class="font-display text-2xl font-bold text-brand-ink">$${p.price.toFixed(2)}</span>
-              <a href="${p.paymentUrl}" target="_blank" class="text-xs font-bold text-brand-coral hover:underline">
-                Compra directa →
-              </a>
+              <button onclick="buySingle('${p.id}')" class="text-xs font-bold text-brand-coral hover:underline">Compra directa →</button>
             </div>
-            <button onclick="addToCart('${p.id}')" class="w-full bg-brand-coral hover:bg-[#f26c55] text-white font-display font-semibold py-2.5 rounded-full transition">
-              Agregar al carrito
-            </button>
+            <button onclick="addToCart('${p.id}')" class="w-full bg-brand-coral hover:bg-[#f26c55] text-white font-display font-semibold py-2.5 rounded-full transition">Agregar al carrito</button>
           </div>
-        </article>
-      `).join("");
+        </article>`).join("");
     }
 
     function renderPackGrid() {
-      const grid = document.getElementById("pack-grid");
       const eligible = PRODUCTS.filter(p => p.packEligible);
-
-      grid.innerHTML = eligible.map(p => {
+      document.getElementById("pack-grid").innerHTML = eligible.map(p => {
         const selected = packSelection.has(p.id);
         return `
           <article class="bg-white rounded-3xl overflow-hidden card-shadow border-2 ${selected ? 'border-emerald-400' : 'border-orange-50'} flex flex-col">
@@ -573,29 +252,21 @@
             <div class="p-5 flex-1 flex flex-col">
               <h3 class="font-display font-bold text-lg leading-snug mb-1">${p.title}</h3>
               <p class="text-xs text-slate-600 font-semibold mb-4 flex-1">${p.desc}</p>
-              <div class="flex items-center justify-between mb-3">
-                <span class="font-display text-2xl font-bold">$${p.price.toFixed(2)}</span>
-              </div>
-              <button onclick="togglePackItem('${p.id}')" class="w-full ${selected ? 'bg-slate-200 text-brand-ink hover:bg-slate-300' : 'bg-emerald-500 text-white hover:bg-emerald-600'} font-display font-semibold py-2.5 rounded-full transition">
-                ${selected ? 'Quitar del Pack' : 'Añadir a mi Pack'}
-              </button>
+              <span class="font-display text-2xl font-bold mb-3">$${p.price.toFixed(2)}</span>
+              <button onclick="togglePackItem('${p.id}')" class="w-full ${selected ? 'bg-slate-200 text-brand-ink' : 'bg-emerald-500 text-white'} font-display font-semibold py-2.5 rounded-full transition">${selected ? 'Quitar del Pack' : 'Añadir a mi Pack'}</button>
             </div>
-          </article>
-        `;
+          </article>`;
       }).join("");
       updatePackSummary();
     }
 
     function togglePackItem(id) {
-      if (packSelection.has(id)) packSelection.delete(id);
-      else packSelection.add(id);
+      if (packSelection.has(id)) packSelection.delete(id); else packSelection.add(id);
       renderPackGrid();
     }
 
     function getPackDiscount(subtotal) {
-      for (const tier of CONFIG.PACK_TIERS) {
-        if (subtotal >= tier.min) return tier.percent;
-      }
+      for (const tier of PACK_TIERS) if (subtotal >= tier.min) return tier.percent;
       return 0;
     }
 
@@ -604,33 +275,17 @@
       const subtotal = items.reduce((s, p) => s + p.price, 0);
       const pct = getPackDiscount(subtotal);
       const discount = subtotal * (pct / 100);
-      const total = subtotal - discount;
-
       document.getElementById("pack-subtotal").textContent = `$${subtotal.toFixed(2)}`;
       document.getElementById("pack-discount-pct").textContent = `${pct}%`;
       document.getElementById("pack-discount-amt").textContent = `-$${discount.toFixed(2)}`;
-      document.getElementById("pack-total").textContent = `$${total.toFixed(2)}`;
-
-      const progress = Math.min(100, (subtotal / 60) * 100);
-      document.getElementById("pack-progress").style.width = `${progress}%`;
-
-      const hint = document.getElementById("pack-hint");
-      if (subtotal < 25) hint.textContent = `Te faltan $${(25 - subtotal).toFixed(2)} para 5% de descuento.`;
-      else if (subtotal < 40) hint.textContent = `¡5% activo! Te faltan $${(40 - subtotal).toFixed(2)} para 10% off.`;
-      else if (subtotal < 60) hint.textContent = `¡10% activo! Te faltan $${(60 - subtotal).toFixed(2)} para 15% off.`;
-      else hint.textContent = `🎉 ¡Felicidades! Tienes el máximo descuento (15% off).`;
-
+      document.getElementById("pack-total").textContent = `$${(subtotal - discount).toFixed(2)}`;
+      document.getElementById("pack-progress").style.width = `${Math.min(100, (subtotal / 60) * 100)}%`;
+      document.getElementById("pack-hint").textContent =
+        subtotal < 25 ? `Te faltan $${(25 - subtotal).toFixed(2)} para 5% off.` :
+        subtotal < 40 ? `¡5% activo! Te faltan $${(40 - subtotal).toFixed(2)} para 10% off.` :
+        subtotal < 60 ? `¡10% activo! Te faltan $${(60 - subtotal).toFixed(2)} para 15% off.` :
+        `🎉 ¡Máximo descuento activo (15% off)!`;
       document.getElementById("pack-checkout-btn").disabled = items.length === 0;
-    }
-
-    function checkoutPack() {
-      const items = PRODUCTS.filter(p => packSelection.has(p.id));
-      if (!items.length) return;
-      if (items.length === 1) {
-        window.open(items[0].paymentUrl, "_blank");
-        return;
-      }
-      alert("Para pagos dinámicos de múltiples productos con descuento automático, conecta el endpoint /api/checkout de PagueloFacil en Vercel. Mientras tanto, puedes usar 'Compra directa' en cada producto.");
     }
 
     function renderFree() {
@@ -643,12 +298,9 @@
               <h3 class="font-display font-bold text-xl mt-1">${f.title}</h3>
               <p class="text-sm text-slate-600 font-semibold mt-1">${f.desc}</p>
             </div>
-            <a href="${f.driveUrl}" target="_blank" class="mt-4 inline-block text-center bg-emerald-500 hover:bg-emerald-600 text-white font-display font-semibold px-5 py-2.5 rounded-full transition">
-              Descargar Gratis (PDF)
-            </a>
+            <a href="${f.driveUrl}" target="_blank" class="mt-4 inline-block text-center bg-emerald-500 hover:bg-emerald-600 text-white font-display font-semibold px-5 py-2.5 rounded-full transition">Descargar Gratis (PDF)</a>
           </div>
-        </article>
-      `).join("");
+        </article>`).join("");
     }
 
     function addToCart(id) {
@@ -659,18 +311,13 @@
       toggleCart(true);
     }
 
-    function removeFromCart(index) {
-      cart.splice(index, 1);
-      updateCartUI();
-    }
+    function removeFromCart(idx) { cart.splice(idx, 1); updateCartUI(); }
 
     function updateCartUI() {
       document.getElementById("cart-count").textContent = cart.length;
-      const itemsEl = document.getElementById("cart-items");
-      if (!cart.length) {
-        itemsEl.innerHTML = `<p class="text-slate-500 text-sm text-center py-8 font-semibold">Tu carrito está vacío.</p>`;
-      } else {
-        itemsEl.innerHTML = cart.map((item, idx) => `
+      document.getElementById("cart-items").innerHTML = !cart.length
+        ? `<p class="text-slate-500 text-sm text-center py-8 font-semibold">Tu carrito está vacío.</p>`
+        : cart.map((item, idx) => `
           <div class="flex items-center gap-3 bg-brand-cream p-3 rounded-2xl border border-orange-100">
             <img src="${item.image}" alt="${item.title}" class="w-12 h-14 object-cover rounded-lg" />
             <div class="flex-1 min-w-0">
@@ -678,43 +325,48 @@
               <div class="text-brand-coral font-extrabold text-sm">$${item.price.toFixed(2)}</div>
             </div>
             <button onclick="removeFromCart(${idx})" class="text-slate-400 hover:text-red-500 font-bold text-lg">&times;</button>
-          </div>
-        `).join("");
-      }
-      const total = cart.reduce((s, p) => s + p.price, 0);
-      document.getElementById("cart-total").textContent = `$${total.toFixed(2)}`;
+          </div>`).join("");
+      document.getElementById("cart-total").textContent = `$${cart.reduce((s, p) => s + p.price, 0).toFixed(2)}`;
     }
 
-    function toggleCart(open) {
-      document.getElementById("cart-modal").classList.toggle("hidden", !open);
+    function toggleCart(open) { document.getElementById("cart-modal").classList.toggle("hidden", !open); }
+
+    async function buySingle(id) {
+      await sendCheckout([id], "cart");
     }
 
-    function checkoutCart() {
-      if (!cart.length) return;
-      if (cart.length === 1) {
-        window.open(cart[0].paymentUrl, "_blank");
-        return;
+    async function payOrder(mode) {
+      const ids = mode === "pack" ? Array.from(packSelection) : cart.map(i => i.id);
+      if (!ids.length) return;
+      await sendCheckout(ids, mode);
+    }
+
+    async function sendCheckout(items, mode) {
+      try {
+        const res = await fetch("/api/checkout", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ items, mode })
+        });
+        const data = await res.json();
+        if (data.checkoutUrl) window.open(data.checkoutUrl, "_blank");
+        else alert(data.error || "No se pudo iniciar el pago.");
+      } catch (e) {
+        alert("Error de conexión al iniciar el pago.");
       }
-      alert("Para pagar varios productos en una sola transacción automática, conecta el endpoint /api/checkout de PagueloFacil en Vercel. Mientras tanto, usa 'Compra directa' en cada producto o elige 1 producto en el carrito.");
     }
 
     function openPreview(src) {
       document.getElementById("preview-img").src = src;
-      const modal = document.getElementById("preview-modal");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
+      const m = document.getElementById("preview-modal");
+      m.classList.remove("hidden"); m.classList.add("flex");
     }
-
     function closePreview() {
-      const modal = document.getElementById("preview-modal");
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
+      const m = document.getElementById("preview-modal");
+      m.classList.add("hidden"); m.classList.remove("flex");
     }
 
-    initLinks();
-    renderCatalog();
-    renderFree();
-    updateCartUI();
+    loadStore();
   </script>
 </body>
 </html>
