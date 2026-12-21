@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡Gracias por tu compra! | Creciendo con Arlet</title>
+  <link rel="icon" type="image/png" href="img/logogigks1.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Nunito', sans-serif; background-color: #FFFBF5; color: #2D2A32; }
+    h1, h2, .font-display { font-family: 'Fredoka', sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+  <main class="bg-white rounded-3xl shadow-xl border border-orange-100 max-w-xl w-full p-8 text-center">
+    <img src="img/logogigks1.png" alt="Growing in God Kids" class="h-16 w-16 mx-auto rounded-full object-cover shadow-sm mb-4" />
+    <span class="inline-block bg-emerald-100 text-emerald-700 font-extrabold text-xs px-3 py-1 rounded-full mb-3">
+      ✅ PAGO RECIBIDO
+    </span>
+    <h1 class="font-display text-3xl font-bold mb-2">¡Gracias por tu compra!</h1>
+    <p class="text-slate-600 font-semibold text-sm mb-6">
+      Aquí tienes tus enlaces de descarga directa en Google Drive. Guarda este enlace o descarga tus archivos ahora mismo:
+    </p>
+
+    <div id="downloads-list" class="space-y-3 text-left mb-6">
+      <p class="text-slate-500 text-sm text-center font-semibold">Preparando tus descargas...</p>
+    </div>
+
+    <a href="/" class="inline-block bg-[#FF7E67] hover:bg-[#f26c55] text-white font-display font-semibold px-6 py-2.5 rounded-full transition">
+      Volver a la tienda
+    </a>
+  </main>
+
+  <script>
+    async function loadDownloads() {
+      const params = new URLSearchParams(window.location.search);
+      const items = params.get("items") || "";
+      const listEl = document.getElementById("downloads-list");
+
+      if (!items) {
+        listEl.innerHTML = `<p class="text-red-500 text-sm text-center font-semibold">No se especificaron productos en este enlace.</p>`;
+        return;
+      }
+
+      try {
+        const res = await fetch(`/api/downloads?items=${encodeURIComponent(items)}`);
+        const data = await res.json();
+        if (!data.downloads || !data.downloads.length) {
+          listEl.innerHTML = `<p class="text-red-500 text-sm text-center font-semibold">No se encontraron archivos disponibles para este pedido.</p>`;
+          return;
+        }
+        listEl.innerHTML = data.downloads.map(d => `
+          <a href="${d.url}" target="_blank" class="flex items-center justify-between gap-3 bg-[#FFFBF5] border border-emerald-200 hover:bg-emerald-50 p-4 rounded-2xl transition">
+            <span class="font-bold text-sm text-[#2D2A32]">${d.title}</span>
+            <span class="bg-emerald-500 text-white text-xs font-extrabold px-3 py-1.5 rounded-full whitespace-nowrap">Descargar PDF →</span>
+          </a>
+        `).join("");
+      } catch (e) {
+        listEl.innerHTML = `<p class="text-red-500 text-sm text-center font-semibold">Error al cargar tus descargas.</p>`;
+      }
+    }
+    loadDownloads();
+  </script>
+</body>
+</html>
