@@ -43,7 +43,14 @@ export default async function handler(req, res) {
     const subtotal = validItems.reduce((sum, item) => sum + item.price, 0);
     const discountPct = mode === "pack" ? getDiscountPercent(subtotal) : 0;
     const total = Number((subtotal * (1 - discountPct / 100)).toFixed(2));
-    const description = validItems.map(i => i.title).join(", ").slice(0, 140);
+
+    // Limpia tildes y acentos para evitar caracteres raros en el resumen de PagueloFacil
+    const description = validItems
+      .map(i => i.title)
+      .join(", ")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .slice(0, 140);
 
     const cclw = process.env.PAGUELOFACIL_CCLW;
     const token = process.env.PAGUELOFACIL_TOKEN;
